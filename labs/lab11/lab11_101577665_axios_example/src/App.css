@@ -1,0 +1,121 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+/* User List heading */
+.user-list-heading {
+  background-color: #28a745;
+  color: #222222;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* User card background */
+.person-card {
+  background-color: #169eae;
+  border: none;
+  border-radius: 0;
+  color: #111111;
+}
+
+/* Name and ID at the top */
+.person-card-header {
+  background-color: #149aaa;
+  color: #111111;
+  font-size: 12px;
+  font-weight: bold;
+  border: none;
+  padding: 8px;
+}
+
+/* Left side: Picture and Details button */
+.person-image-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* Circular profile picture with white border */
+.person-image {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+}
+
+/* Details button underneath picture */
+.details-button {
+  margin-top: 10px;
+}
+
+/* Right side: User information */
+.person-info {
+  color: #111111;
+  padding-top: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Individual information rows */
+.person-info .info-row {
+  width: 100%;
+  margin-bottom: 7px;
+  font-size: 12px;
+}
+
+/* Information labels */
+.info-label {
+  text-align: left;
+  font-weight: bold;
+  color: #111111;
+}
+
+/* Information values */
+.info-value {
+  text-align: left;
+  color: #111111;
+  overflow-wrap: anywhere;
+}
+
+/* Additional details */
+.additional-details {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.additional-details h6 {
+  font-weight: bold;
+  color: #111111;
+  margin-bottom: 10px;
+}
+
+/* Mobile layout */
+@media (max-width: 767px) {
+
+  .person-image-column {
+    margin-bottom: 20px;
+    align-items: flex-start;
+  }
+
+  .person-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .person-info .info-row {
+    font-size: 11px;
+  }
+
+}

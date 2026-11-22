@@ -1,0 +1,114 @@
+
+/* General page styling */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+}
+
+/* Green User List heading */
+.user-list-heading {
+  background-color: #28a745;
+  color: #222222;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* Turquoise user card */
+.person-card {
+  background-color: #169eae;
+  border: none;
+  border-radius: 0;
+  color: #111111;
+}
+
+/* Header containing name and UUID */
+.person-card-header {
+  background-color: #149aaa;
+  color: #111111;
+  font-size: 12px;
+  font-weight: bold;
+  border: none;
+  padding: 8px;
+}
+
+/* Left column containing picture and button */
+.person-image-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Circular profile picture */
+.person-image {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Details button below picture */
+.details-button {
+  margin-top: 10px;
+}
+
+/* Right side user information */
+.person-info {
+  color: #111111;
+  padding-top: 5px;
+}
+
+/* Each information row */
+.info-row {
+  margin-bottom: 7px;
+  font-size: 12px;
+}
+
+/* Information labels */
+.info-label {
+  text-align: right;
+  font-weight: bold;
+  color: #111111;
+}
+
+/* Information values */
+.info-value {
+  text-align: left;
+  color: #111111;
+  overflow-wrap: anywhere;
+}
+
+/* Additional information */
+.additional-details {
+  margin-top: 15px;
+  padding: 10px;
+  border-top: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.additional-details h6 {
+  font-weight: bold;
+  color: #111111;
+  margin-bottom: 10px;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 767px) {
+
+  .person-image-column {
+    margin-bottom: 20px;
+  }
+
+  .person-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .info-row {
+    font-size: 11px;
+  }
+
+}
